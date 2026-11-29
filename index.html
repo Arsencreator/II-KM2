@@ -406,7 +406,7 @@ create policy "delete own" on public.documents for delete using (auth.uid() = us
    anon key Supabase публичный по замыслу; доступ к данным
    ограничен политиками RLS (SQL во вкладке «Аккаунт»).
    ========================================================= */
-const CONFIG = { SUPABASE_URL: "", SUPABASE_ANON_KEY: "" };
+const CONFIG = { SUPABASE_URL: "https://ikrlkuzdmsrreiioaxse.supabase.co", SUPABASE_ANON_KEY: "sb_publishable__PiKRj9ehTxLrqsAzvPQyg_zkSyijYM" };
 const VERIFIED_AT = "29.11.2026"; // дата сверки ссылок на статьи
 
 const T = (ru, kk, en) => ({ ru, kk, en });
